@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://andostay.github.io/sitemap.xml
